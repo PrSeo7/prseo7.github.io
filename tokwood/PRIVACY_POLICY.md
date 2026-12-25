@@ -48,7 +48,7 @@ If you live in California: we do not sell or share personal information, and we 
 
 ## 7. Children
 
-The App is not directed to children under 13 (16 in the EEA). It collects no personal data from anyone, of any age.
+The App is not directed to children under 13. It collects no personal data from anyone, of any age.
 
 ## 8. Changes to This Policy
 
