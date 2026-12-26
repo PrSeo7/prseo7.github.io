@@ -24,6 +24,9 @@ defaults:
   - scope: { path: "tokwood" }
     values:
       description: "How the Tokwood app handles your data: usage statistics through Firebase Analytics, with no accounts and no ads."
+  - scope: { path: "gelaway" }
+    values:
+      description: "How the Gelaway app handles your data: usage statistics through Firebase Analytics, with no accounts and no ads."
   - scope: { path: "privacy-policy" }
     values:
       description: "How prseo7.github.io handles your data: Google Analytics runs only if you accept cookies, and you can change your choice."
