@@ -1,6 +1,6 @@
 # Privacy Policy for EasyVocab
 
-**Last Updated:** October 4, 2026
+**Last Updated:** December 27, 2026
 
 EasyVocab is a vocabulary flashcard app made by PrSeo7, an independent developer. This page explains what data the App handles, why, and what you can do about it. PrSeo7 is the data controller for the processing described here; contact: hello.prseo7@gmail.com.
 
@@ -17,7 +17,7 @@ EasyVocab is a vocabulary flashcard app made by PrSeo7, an independent developer
 **Usage analytics (Firebase Analytics, all users)**
 - Device model and operating system version
 - A Firebase installation identifier that Google assigns to this installation (it changes if you reinstall); on iOS also Apple's identifier for vendors (IDFV), which is shared by all PrSeo7 apps on your device
-- How you use the App: review sessions and each review result (whether you remembered or forgot a word), study-streak milestones, theme changes, opening the study calendar (with the number of days you have studied), taps on the "More by PrSeo7" links, when the App asks the store to show its rating prompt, whether banner ads loaded and were shown (free version), and purchase or restore events, including the price, the currency and the store's transaction number for the Premium purchase
+- How you use the App: review sessions and each review result (whether you remembered or forgot a word), study-streak milestones, theme changes, opening the study calendar (with the number of days you have studied), the match game (when it was offered, started and finished, the number of word pairs, how many you got right on the first try and how long the round took, but not which words), taps on the "More by PrSeo7" links, when the App asks the store to show its rating prompt, whether banner ads loaded and were shown (free version), and purchase or restore events, including the price, the currency and the store's transaction number for the Premium purchase
 - Your premium status and app theme
 - Approximate location at country/region level, which Google derives from a masked IP address. This applies to all users, including Premium. The App requests no location permission and never uses your device's location services
 - Firebase Analytics does not collect the Android advertising ID. On iOS the advertising identifier is available to Google only if you allowed tracking in the iOS tracking prompt
@@ -118,6 +118,7 @@ This page describes what happens when you use the App; it is not a request for c
 
 ## Change history
 
+- **December 27, 2026:** Usage analytics now also records use of the new match game: when it was offered, started and finished, the number of pairs, the first-try score and the time taken. The words themselves are not sent. Nothing else changed about what is collected
 - **October 4, 2026:** Usage analytics now also records whether banner ads loaded and were shown (free version). Nothing else changed about what is collected. On Android the daily reminder now arrives around, rather than exactly at, the chosen time, and no alarm permission is requested
 - **October 3, 2026:** Ads are now served by Unity's networks Unity Ads and ironSource Ads and by Meta Audience Network, mediated by Unity LevelPlay, instead of Google AdMob. Before the first ad the App asks every user of the free version: on iOS an information screen followed by the iOS tracking prompt, on Android a choice between personalized and non-personalized ads. On Android, Meta Audience Network does not serve ads in the EEA, the UK and Switzerland. Nothing else changed about what is collected. The list of usage data now matches what the App actually sends (marking a word as learned removed, as the App does not report it; review results, streaks, the study calendar, "More by PrSeo7" taps and rating requests added), and a legal basis for the font download is stated
 - **September 9, 2026:** The purchase event sent to Firebase Analytics now includes the store's transaction number, so a single purchase cannot be counted twice. Nothing else changed about what is collected
