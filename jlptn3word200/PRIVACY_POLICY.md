@@ -1,6 +1,6 @@
 # Privacy Policy for JLPT Vocab Master
 
-**Last Updated:** October 6, 2026 (4.10.0)
+**Last Updated:** December 28, 2026 (4.15.0)
 
 JLPT Vocab Master (shown on your device as "JLPT Vocab") is a Japanese vocabulary flashcard app made by PrSeo7, an independent developer. This page explains what data the App handles, why, and what you can do about it. PrSeo7 is the data controller for the processing described here; contact: hello.prseo7@gmail.com.
 
@@ -17,7 +17,7 @@ JLPT Vocab Master (shown on your device as "JLPT Vocab") is a Japanese vocabular
 **Usage analytics (Firebase Analytics, all users)**
 - Device model and operating system version
 - A Firebase installation identifier that Google assigns to this installation (it changes if you reinstall); on iOS also Apple's identifier for vendors (IDFV), which is shared by all PrSeo7 apps on your device. On Android the Android ID is not collected
-- App opens and session length (Firebase's standard events), Premium purchase or restore events (which product, whether it succeeded, and for a completed purchase its price and currency), when you open the Study Calendar, the number of days on which you have studied, and, in the free version, whether banner ads loaded and were shown (with the screen and the banner size only). The App sends no record of which words you study or how you answer
+- App opens and session length (Firebase's standard events), Premium purchase or restore events (which product, whether it succeeded, and for a completed purchase its price and currency), when you open the Study Calendar, the number of days on which you have studied, when the match game or the sentence game is offered, started and finished (from which screen, how many pairs or sentences, how many were right on the first try, how many hints were used in the sentence game, and how long it took), and, in the free version, whether banner ads loaded and were shown (with the screen and the banner size only). The App sends no record of which words you study or how you answer a single word or sentence
 - Approximate location at country/region level, which Google derives from a masked IP address. This applies to all users, including Premium. The App requests no location permission and never uses your device's location services
 - Firebase Analytics does not collect the Android advertising ID. On iOS the advertising identifier is available to Google only if you allowed tracking in the iOS tracking prompt
 
@@ -114,6 +114,8 @@ This page describes what happens when you use the App; it is not a request for c
 
 ## Change history
 
+- **December 28, 2026 (4.15.0):** Sentence game added. Analytics also receives totals for each round (the screen it was opened from, the number of sentences, the first-try score, the number of hints and the duration), never the words or sentences
+- **December 27, 2026 (4.14.0):** Match game added. Analytics also receives totals for each round (the screen it was opened from, the number of pairs, the first-try score and the duration), never the words
 - **October 6, 2026 (4.10.0):** Ads are now served by Unity's networks Unity Ads and ironSource Ads, mediated by Unity LevelPlay, instead of Google AdMob. Before the first ad the App asks every user of the free version: on iOS an information screen followed by the iOS tracking prompt, on Android a choice between personalized and non-personalized ads. The App also records three banner events (loaded, failed, shown) that carry only the screen and the ad size and no longer lets Firebase Analytics collect the Android ID
 - **September 18, 2026:** Study Calendar added. When you open it, analytics also receives the number of days on which you have studied (a single count)
 - **September 5, 2026:** Rewritten in plain language. Corrections: Meta Audience Network removed (the App no longer includes it); analytics described as Firebase's standard events plus purchase events, not "which screens you visit" or "anonymous"; no deletion-on-request claim; IP-based approximate location applies to all users; Simplified Chinese listed; on-device storage, system backups, backup export and import, Google Fonts downloads, the iOS identifier for vendors, and crash-report details disclosed; retention periods, legal bases, complaint right, controller and transfer details added; "use = consent" clause removed; children's section states the App is not directed to children under 13 (16 in the EEA); the policy is now linked from inside the App
